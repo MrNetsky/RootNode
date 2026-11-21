@@ -5,7 +5,9 @@ sidebar_label: Mi camino a Linux
 authors: [MrNetsky]
 tags: 
     - linux
-    - python
+    - windows
+    - hardware
+    - retro-computing
 ---
 
 import Comment from '@site/src/components/GiscusComponent';

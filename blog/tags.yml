@@ -4,21 +4,41 @@ python:
   permalink: /python
 
 linux:
-  label: "Linux Mint & SysAdmin"
-  description: "Configuraciones, comandos y tips para Linux Mint y administración de sistemas."
+  label: "Linux & SysAdmin"
+  description: "Distribuciones, configuraciones, comandos y administración de sistemas Linux."
   permalink: /linux
+
+windows:
+  label: "Windows & PowerShell"
+  description: "Configuración, personalización y herramientas del entorno Windows."
+  permalink: /windows
+
+terminal:
+  label: "Terminal & CLI"
+  description: "Terminales, shells, prompts y herramientas para trabajar desde la línea de comandos."
+  permalink: /terminal
+
+neovim:
+  label: "Neovim & Vim"
+  description: "Configuración, personalización y herramientas para trabajar con Neovim y Vim."
+  permalink: /neovim
+
+tmux:
+  label: "Tmux"
+  description: "Configuración, atajos y administración de sesiones con tmux."
+  permalink: /tmux
 
 ps2-modding:
   label: "PS2 & OPL"
-  description: "Guías sobre ejecución de juegos vía red (SMB) y uso de Open PS2 Loader."
+  description: "Guías sobre ejecución de juegos vía red (SMB), modding y uso de Open PS2 Loader."
   permalink: /ps2
 
-meshtastic:
-  label: "Redes Meshtastic"
-  description: "Explorando la comunicación off-grid mediante nodos LoRa."
-  permalink: /meshtastic
+hardware:
+  label: "Hardware & Reparación"
+  description: "Mantenimiento, diagnóstico, reparación y reutilización de equipos."
+  permalink: /hardware
 
-lazyvim:
-  label: "Configuración de LazyVim"
-  description: "Instalación y tips de funcionamiento"
-  permalink: /vim
+retro-computing:
+  label: "Retrocomputing"
+  description: "Hardware antiguo, sistemas clásicos y proyectos para recuperar equipos."
+  permalink: /retro-computing
