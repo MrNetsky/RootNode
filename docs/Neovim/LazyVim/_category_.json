@@ -1,6 +1,6 @@
 {
-  "label": "NeoVim",
-  "position": 4,
+  "label": "LazyVim",
+  "position": 1,
   "link": {
     "type": "generated-index",
     "description": "Instalación de LazyVim, configuración y funcionamiento."
