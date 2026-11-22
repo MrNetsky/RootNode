@@ -11,6 +11,7 @@ tags:
   - git
   - python
   - docusaurus
+  - arch-linux
 keywords: [arch, linux, wget, python, tmux, git, npm, nodejs, pnpm, corepack]
 ---
 

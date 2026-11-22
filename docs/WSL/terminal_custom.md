@@ -8,6 +8,7 @@ tags:
   - linux
   - windows
   - wsl
+  - arch-linux
 keywords: [arch, linux, oh-my-posh, curl, nerdfonts, wsl, wsl2]
 ---
 

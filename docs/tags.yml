@@ -1,8 +1,13 @@
 # --- Ecosistema Linux & Terminal ---
 linux:
-  label: "Linux Mint & SysAdmin"
-  description: "Configuración, mantenimiento y optimización de entornos basados en Linux (Mint Mate)."
+  label: "Linux & SysAdmin"
+  description: "Configuración, mantenimiento y optimización de distribuciones y entornos basados en Linux."
   permalink: /linux-sysadmin
+
+arch-linux:
+  label: "Arch Linux"
+  description: "Instalación, configuración, mantenimiento y personalización de Arch Linux."
+  permalink: /arch-linux
 
 wsl:
   label: "WSL (Windows Subsystem for Linux)"
@@ -13,6 +18,16 @@ windows:
   label: "Windows"
   description: "Artículos relacionados con el sistema operativo de Microsoft, WSL y herramientas compatibles."
   permalink: /windows
+
+terminal:
+  label: "Terminal & CLI"
+  description: "Herramientas, paginadores y utilidades para trabajar desde la línea de comandos."
+  permalink: /terminal-cli
+
+shell:
+  label: "Shell & Bash"
+  description: "Configuración de shells, variables de entorno, perfiles y automatización mediante scripts."
+  permalink: /shell-bash
 
 lazyvim:
   label: "LazyVim & Neovim"
@@ -41,11 +56,6 @@ docusaurus:
   permalink: /docusaurus-config
 
 # --- Hardware & Redes ---
-meshtastic:
-  label: "Meshtastic & LoRa"
-  description: "Documentación sobre redes de radio malladas descentralizadas y hardware off-grid."
-  permalink: /meshtastic-networks
-
 ps2-modding:
   label: "PS2 Legacy & OPL"
   description: "Preservación de hardware y carga de backups mediante Open PS2 Loader y protocolos de red."
