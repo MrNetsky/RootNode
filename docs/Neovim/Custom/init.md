@@ -124,3 +124,69 @@ return M
 Si require() carga correctamente el módulo, success será true. Si falla, será false.
 
 `vim.notify()` es una función de la API de Neovim que muestra notificaciones.
+
+Luego de esto, volvemos a `lua/custonvim/init.lua`, lo abrimos con NeoVim y modificamos su contenido por: 
+
+```lua title="Lua"
+
+-- Custonvim core initialization.
+
+local M = {}
+
+-- Load module loader.
+local loader = require("custonvim.core.loader")
+
+-- Load core configuration.
+loader.load("custonvim.config.options")
+loader.load("custonvim.config.keymaps")
+loader.load("custonvim.config.autocmds")
+
+return M
+
+```
+
+Ahora quedan configurar los módulos de options, keymaps y autocmds. Comenzando con el primero lo abrimos en NeoVim y ponemos lo siguiente:
+
+```lua title="Lua"
+
+-- Custonvim general editor options.
+
+local opt = vim.opt
+
+-- Line numbers.
+opt.number = true
+opt.relativenumber = true
+
+-- Indentation.
+opt.tabstop = 4
+opt.shiftwidth = 4
+opt.softtabstop = 4
+opt.expandtab = true
+opt.smartindent = true
+
+-- Search.
+opt.ignorecase = true
+opt.smartcase = true
+opt.hlsearch = true
+opt.incsearch = true
+
+-- Clipboard.
+opt.clipboard = "unnamedplus"
+
+-- Interface.
+opt.mouse = "a"
+opt.cmdheight = 1
+opt.showmode = true
+opt.termguicolors = true
+
+-- Editing.
+opt.swapfile = false
+opt.undofile = true
+opt.updatetime = 250
+
+-- Notifications and messages.
+opt.errorbells = false
+opt.visualbell = false
+
+```
+
